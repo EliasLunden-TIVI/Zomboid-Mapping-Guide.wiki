@@ -1,7 +1,10 @@
 A list of every `roomdefinition` circa Build 41.6x and what containers it affects.
+- Source: https://theindiestone.com/forums/index.php?/topic/38185-new-room-definitions-4165/
+
 
 > [!note]
 > Any container you place that does not have an entry in the roomdef you have used will instead pull it's loot from the "all" definition for that container:
+
 
 ### aesthetic
 
@@ -1077,7 +1080,7 @@ A list of every `roomdefinition` circa Build 41.6x and what containers it affect
 
  
 
-metalshop
+### metalshop
 
      counter
 
@@ -1087,7 +1090,7 @@ metalshop
 
  
 
-mexicankitchen
+### mexicankitchen
 
      counter
 
@@ -1103,7 +1106,8 @@ mexicankitchen
 
  
 
-motelroom
+### motelroom
+
     fridge
     freezer
     bin
@@ -1114,7 +1118,8 @@ motelroom
 
  
 
-motelroomoccupied
+### motelroomoccupied
+
     freezer
     fridge
     bin
@@ -1124,7 +1129,7 @@ motelroomoccupied
 
  
 
-movierental
+### movierental
 
      clothingrack
 
@@ -1138,12 +1143,13 @@ movierental
 
  
 
-musicstore
+### musicstore
+
     shelves
 
  
 
-newspaperprint
+### newspaperprint
 
      crate
 
@@ -1151,21 +1157,21 @@ newspaperprint
 
  
 
-newspapershipping
+### newspapershipping
 
-crate
+     crate
 
-metal_shelves
+     metal_shelves
 
  
 
-newspaperstorage
+### newspaperstorage
 
      crate
 
  
 
-office
+### office
 
      crate
 
@@ -1181,7 +1187,7 @@ office
 
  
 
-officestorage
+### officestorage
 
      crate
 
@@ -1189,12 +1195,12 @@ officestorage
 
  
 
-optometrist
+### optometrist
     counter
 
  
 
-paintershop
+### paintershop
 
      crate
 
@@ -1204,7 +1210,7 @@ paintershop
 
  
 
-pawnshop
+### pawnshop
 
      counter
 
@@ -1220,13 +1226,13 @@ pawnshop
 
  
 
-pawnshopcooking
+### pawnshopcooking
 
      all
 
  
 
-pawnshopoffice
+### pawnshopoffice
 
      crate
 
@@ -1238,7 +1244,7 @@ pawnshopoffice
 
  
 
-pawnshopstorage
+### pawnshopstorage
 
      crate
 
@@ -1248,7 +1254,7 @@ pawnshopstorage
 
  
 
-pharmacy
+### pharmacy
     counter
     fridge
     freezer
@@ -1256,7 +1262,8 @@ pharmacy
 
  
 
-pharmacystorage
+### pharmacystorage
+
     metal_shelves
     fridge
     freezer
@@ -1264,7 +1271,7 @@ pharmacystorage
 
  
 
-photoroom
+### photoroom
 
      counter
 
@@ -1272,13 +1279,13 @@ photoroom
 
  
 
-picnic
+### picnic
 
      crate
 
  
 
-pileocrepe
+### pileocrepe
 
      counter
 
@@ -1286,7 +1293,7 @@ pileocrepe
 
  
 
-pizzakitchen
+### pizzakitchen
     fridge
     freezer
     counter
@@ -1296,40 +1303,40 @@ pizzakitchen
 
  
 
-pizzawhirled
+### pizzawhirled
     wardrobe
     displaycase
 
  
 
-plazastorel
+### plazastorel
     counter
 
  
 
-policestorage
+### policestorage
     locker
     metal_shelves
 
  
 
-pool
+### pool
 
      locker
 
  
 
-post
+### post
     counter
 
  
 
-poststorage
+### poststorage
     all
 
  
 
-potatostorage
+### potatostorage
 
      crate
 
@@ -1337,13 +1344,13 @@ potatostorage
 
  
 
-prisoncells
+### prisoncells
 
      wardrobe
 
  
 
-producestorage
+### producestorage
 
      counter
 
@@ -1353,7 +1360,7 @@ producestorage
 
  
 
-radiofactory
+### radiofactory
 
      counter
 
@@ -1363,7 +1370,7 @@ radiofactory
 
  
 
-radioshipping
+### radioshipping
 
      crate
 
@@ -1371,7 +1378,7 @@ radioshipping
 
  
 
-radiostorage
+### radiostorage
 
      crate
 
@@ -1379,20 +1386,20 @@ radiostorage
 
  
 
-restaurant
+### restaurant
     counter
     shelves
 
  
 
-restaurantkitchen
+### restaurantkitchen
     freezer
     fridge
     counter
 
  
 
-schoolstorage
+### schoolstorage
 
      counter
 
@@ -1404,7 +1411,7 @@ schoolstorage
 
  
 
-seafoodkitchen
+### seafoodkitchen
 
      counter
 
@@ -1420,42 +1427,42 @@ seafoodkitchen
 
  
 
-security
+### security
     locker
 
  
 
-sewingstorage
+### sewingstorage
     metal_shelves
     crate
 
  
 
-sewingstore
+### sewingstore
     counter
     shelves
 
  
 
-shed
+### shed
     other
     logs
 
  
 
-shoestore
+### shoestore
     shelves
     counter
 
  
 
-sodatruck
+### sodatruck
 
      crate
 
  
 
-spiffo dining
+### spiffo dining
 
      counter
 
@@ -1463,20 +1470,20 @@ spiffo dining
 
  
 
-spiffoskitchen
+### spiffoskitchen
     freezer
     fridge
     counter
 
  
 
-spiffosstorage
+### spiffosstorage
     metal_shelves
     crate
 
  
 
-sportstorage
+### sportstorage
     metal_shelves
     shelves
     crate
@@ -1485,25 +1492,25 @@ sportstorage
 
  
 
-sportstore
+### sportstore
     shelves
     clothingrack
     counter
 
  
 
-storageunit
+### storageunit
     all
 
  
 
-stripclub
+### stripclub
 
      dresser
 
  
 
-sushidining
+### sushidining
 
      counter
 
@@ -1511,7 +1518,7 @@ sushidining
 
  
 
-sushikitchen
+### sushikitchen
 
      counter
 
@@ -1527,35 +1534,36 @@ sushikitchen
 
  
 
-theatre
+### theatre
     counter
 
  
 
-theatrekitchen
+### theatrekitchen
     freezer
     fridge
     counter
 
  
 
-theatrestorage
+### theatrestorage
     crate
 
  
 
-toolstore
+### toolstore
+
     shelves
     counter
 
  
 
-toystore
+### toystore
     shelves
 
  
 
-toystorestorage
+### toystorestorage
 
      shelves
 
@@ -1563,12 +1571,12 @@ toystorestorage
 
  
 
-warehouse
+### warehouse
     crate
 
  
 
-westernkitchen
+### westernkitchen
 
      counter
 
@@ -1584,7 +1592,7 @@ westernkitchen
 
  
 
-whiskeybottling
+### whiskeybottling
 
      counter
 
@@ -1596,7 +1604,7 @@ whiskeybottling
 
  
 
-wirefactory
+### wirefactory
 
      counter
 
@@ -1606,13 +1614,13 @@ wirefactory
 
  
 
-zippeestorage
+### zippeestorage
     crate
     metal_shelves
 
  
 
-zippeestore
+### zippeestore
     fridge
     freezer
     counter
