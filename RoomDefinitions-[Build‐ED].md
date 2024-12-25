@@ -3,7 +3,7 @@ A list of every `roomdefinition` circa Build 41.6x and what containers it affect
 
 
 > [!note]
-> Any container you place that does not have an entry in the roomdef you have used will instead pull it's loot from the "all" definition for that container:
+> Any container you place that does not have an entry in the roomdef you have used will instead pull it's loot from the "all" definition for that container: - [RingoD123](https://theindiestone.com/forums/index.php?/profile/66-ringod123/)
 
 
 ### aesthetic
