@@ -265,14 +265,14 @@ A list of every `roomdefinition` circa Build 41.6x and what containers it affect
 
  
 
-burgerkitchen
+### burgerkitchen
     freezer
     fridge
     counter
 
  
 
-butcher
+### butcher
     displaycasebutcher
     fridge
     freezer
@@ -281,7 +281,7 @@ butcher
 
  
 
-cabinetfactory
+### cabinetfactory
 
      crate
 
@@ -291,7 +291,7 @@ cabinetfactory
 
  
 
-cabinetshipping
+### cabinetshipping
 
      counter
 
@@ -301,13 +301,13 @@ cabinetshipping
 
  
 
-cafe
+### cafe
     counter
     displaycase
 
  
 
-cafekitchen
+### cafekitchen
     fridge
     freezer
     counter
@@ -315,7 +315,7 @@ cafekitchen
 
  
 
-cafeteria
+### cafeteria
 
      counter
 
@@ -329,7 +329,7 @@ cafeteria
 
  
 
-cafeteriakitchen
+### cafeteriakitchen
 
      counter
 
@@ -345,7 +345,7 @@ cafeteriakitchen
 
  
 
-camerastore
+### camerastore
 
      counter
 
@@ -359,7 +359,7 @@ camerastore
 
  
 
-camping
+### camping
     clothingrack
     fridge
     freezer
@@ -368,8 +368,8 @@ camping
 
  
 
-campingstorage
-###     crate
+### campingstorage
+    crate
 
 
 
@@ -743,7 +743,7 @@ campingstorage
 
  
 
-gardenstore
+### gardenstore
     counter
     clothingrack
     metal_shelves
@@ -752,13 +752,13 @@ gardenstore
 
  
 
-gasstorage
+### gasstorage
     crate
     metal_shelves
 
  
 
-gasstore
+### gasstore
     fridge
     freezer
     counter
@@ -766,7 +766,7 @@ gasstore
 
  
 
-generalstore
+### generalstore
     fridge
     freezer
     counter
@@ -775,24 +775,24 @@ generalstore
 
  
 
-generalstorestorage
+### generalstorestorage
     other
 
  
 
-giftstorage
+### giftstorage
     crate
 
  
 
-giftstore
+### giftstore
     shelves
     displaycase
     counter
 
  
 
-gigamart
+### gigamart
     grocerstand
     displaycasebutcher
     displaycasebakery
@@ -804,12 +804,12 @@ gigamart
 
  
 
-gigamartkitchen
+### gigamartkitchen
     counter
 
  
 
-grocery
+### grocery
     grocerstand
     displaycasebakery
     displaycasebutcher
@@ -822,7 +822,7 @@ grocery
 
  
 
-grocerystorage
+### grocerystorage
     metal_shelves
     fridge
     freezer
@@ -830,7 +830,7 @@ grocerystorage
 
  
 
-gunstore
+### gunstore
     counter
     displaycase
     locker
@@ -838,41 +838,41 @@ gunstore
 
  
 
-gunstorestorage
+### gunstorestorage
     all
 
  
 
-gym
+### gym
 
      metal_shelves
 
  
 
-hall
+### hall
     counter
 
  
 
-hospitalstorage
+### hospitalstorage
 
      metal_shelves
 
  
 
-housewarestore
+### housewarestore
     shelves
 
  
 
-hunting
+### hunting
     locker
     metal_shelves
     other
 
  
 
-icecream
+### icecream
 
      counter
 
@@ -884,7 +884,7 @@ icecream
 
  
 
-icecreamkitchen
+### icecreamkitchen
     counter
     freezer
     fridge
@@ -893,7 +893,7 @@ icecreamkitchen
 
  
 
-italiankitchen
+### italiankitchen
 
      counter
 
@@ -909,7 +909,7 @@ italiankitchen
 
  
 
-italianrestaurant
+### italianrestaurant
 
      counter
 
@@ -919,14 +919,14 @@ italianrestaurant
 
  
 
-janitor
+### janitor
     metal_shelves
     counter
     crate
 
  
 
-jayschicken_kitchen
+### jayschicken_kitchen
     restaurantdisplay
     freezer
     fridge
@@ -934,7 +934,7 @@ jayschicken_kitchen
 
  
 
-jewelrystorage
+### jewelrystorage
 
      metal_shelves
 
@@ -942,12 +942,12 @@ jewelrystorage
 
  
 
-jewelrystore
+### jewelrystore
     displaycase
 
  
 
-kennels
+### kennels
 
      counter
 
@@ -955,27 +955,27 @@ kennels
 
  
 
-kitchen
+### kitchen
     counter
     overhead
     shelves
 
  
 
-kitchen_crepe
+### kitchen_crepe
     fridge
     freezer
     counter
 
  
 
-kitchenwares
+### kitchenwares
 
      shelves
 
  
 
-knifefactory
+### knifefactory
 
      counter
 
@@ -985,30 +985,30 @@ knifefactory
 
  
 
-knifeshipping
+### knifeshipping
 
      crate
 
  
 
-knifestore
+### knifestore
 
      shelves
 
  
 
-lasertag
+### lasertag
 
      crate
 
  
 
-laundry
+### laundry
     counter
 
  
 
-leatherclothesstore
+### leatherclothesstore
 
  
 
@@ -1022,12 +1022,13 @@ leatherclothesstore
 
  
 
-library
+### library
     counter
 
  
 
-liquorstore
+### liquorstore
+    
     counter
     shelves
     fridge
@@ -1035,42 +1036,42 @@ liquorstore
 
  
 
-livingroom
+### livingroom
     shelves
     counter
     overhead
 
  
 
-lobby
+### lobby
     counter
 
  
 
-loggingfactory
+### loggingfactory
     crate
 
  
 
-loggingtruck
+### loggingtruck
 
      crate
 
  
 
-mechanic
+### mechanic
     wardrobe
     metal_shelves
 
  
 
-medical
+### medical
     counter
     metal_shelves
 
  
 
-medicalstorage
+### medicalstorage
     counter
     metal_shelves
 
